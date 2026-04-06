@@ -1,0 +1,675 @@
+/* =========================================
+   1. RESET & GLOBAL STYLE 
+   ========================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #121212;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+/* =========================================
+   2. HERO SECTION (FULL SCREEN) 
+   ========================================= */
+.hero {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #1e272e 0%, #121212 100%);
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-container {
+  max-width: 800px;
+}
+
+.hero-content h4 {
+  color: #3498db;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.5rem, 8vw, 4rem);
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.highlight {
+  color: #3498db;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #bdc3c7;
+  margin-bottom: 35px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn-primary,
+.btn-outline {
+  padding: 14px 32px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: #3498db;
+  color: white;
+  border: 2px solid #3498db;
+}
+
+.btn-primary:hover {
+  background: #2980b9;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.btn-outline:hover {
+  background: #ffffff;
+  color: #121212;
+  transform: translateY(-3px);
+}
+
+/* =========================================
+   3. NAVIGATION (FAB MENU) 
+   ========================================= */
+.fab-wrapper {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 15px;
+  z-index: 9999;
+}
+
+.fab-main,
+.fab-item {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+.fab-main {
+  background: #3498db;
+  font-size: 24px;
+  z-index: 2;
+}
+
+.fab-item {
+  background: #2c3e50;
+  text-decoration: none;
+  font-size: 18px;
+  opacity: 0;
+  transform: scale(0) translateY(40px);
+  position: absolute;
+}
+
+.fab-wrapper:hover .fab-item,
+.fab-wrapper.active .fab-item {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+  position: relative;
+}
+
+.fab-wrapper:hover .fab-main,
+.fab-wrapper.active .fab-main {
+  transform: rotate(135deg);
+  background: #e74c3c;
+}
+
+.fab-label {
+  position: absolute;
+  right: 70px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  opacity: 0;
+  transition: 0.3s;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.fab-item:hover .fab-label {
+  opacity: 1;
+}
+
+/* =========================================
+   4. ABOUT SECTION 
+   ========================================= */
+.about-section {
+  padding: 100px 10%;
+  background-color: #121212;
+  color: white;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.section-subtitle {
+  color: #3498db;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.about-summary p {
+  color: #bdc3c7;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.detail-group {
+  margin-bottom: 40px;
+}
+
+.detail-group h3 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #3498db;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.experience-item {
+  border-left: 2px solid #3498db;
+  padding-left: 20px;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.experience-item .year {
+  display: block;
+  font-size: 0.85rem;
+  color: #3498db;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+/* --- SOFTWARE / TECH STACK STYLE --- */
+.software-category {
+  margin-bottom: 25px;
+}
+
+.category-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #bdc3c7;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.software-icons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.soft-item {
+  width: 50px;
+  height: 50px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  color: #3498db;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.soft-item:hover {
+  transform: translateY(-5px);
+  background: #3498db;
+  color: #ffffff;
+  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+  border-color: #3498db;
+}
+
+/* =========================================
+   5. PROJECT SECTION 
+   ========================================= */
+.projects-section {
+  padding: 80px 0;
+  background-color: #121212;
+  overflow: hidden;
+}
+
+.center {
+  text-align: center;
+}
+
+.projects-container {
+  display: flex;
+  gap: 25px;
+  padding: 40px 10%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.projects-container::-webkit-scrollbar {
+  display: none;
+}
+
+.project-card {
+  min-width: calc(33.333% - 20px);
+  background: #1a1a1a;
+  border-radius: 20px;
+  border: 1px solid #333;
+  scroll-snap-align: center;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  border-color: #3498db;
+  transform: translateY(-5px);
+}
+
+.project-image {
+  width: 100%;
+  height: 220px;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.project-info {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-info h3 {
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  font-size: 0.9rem;
+  color: #bdc3c7;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+/* Tambahan styling untuk tag tech dan tombol */
+.tech-stack {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.tech-stack span {
+  font-size: 0.75rem;
+  background: #2c3e50;
+  color: #3498db;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+
+.btn-small {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #3498db;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  transition: background 0.3s;
+  align-self: flex-start;
+}
+
+.btn-small:hover {
+  background: #2980b9;
+}
+
+/* RESPONSIVE: Tablet & HP */
+@media (max-width: 1024px) {
+  .project-card {
+    min-width: 45%;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-container {
+    padding: 30px 5%;
+  }
+  .project-card {
+    min-width: 85%;
+  }
+}  
+  .projects-container {
+    /* Beri sedikit ruang di kanan agar kartu terakhir tidak mepet */
+    padding-right: 5%; 
+  }
+}
+  /* Sembunyikan Scrollbar agar terlihat rapi */
+  .projects-container::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.project-content.invert {
+  direction: rtl;
+}
+.project-content.invert .project-info {
+  direction: ltr;
+}
+
+.project-info h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.project-info p {
+  color: #bdc3c7;
+  margin-bottom: 25px;
+}
+
+.tech-stack {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.tech-stack span {
+  background: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid #3498db;
+}
+
+.project-preview img {
+  width: 100%;
+  height: 500px; /* Tentukan tinggi tetap */
+  object-fit: cover; /* Agar gambar terpotong rapi tanpa gepeng */
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  transition: transform 0.4s ease;
+}
+
+.project-preview img:hover {
+  transform: scale(1.03) rotate(1deg);
+}
+
+.btn-small {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.btn-small:hover {
+  border-bottom: 2px solid #3498db;
+}
+
+/* =========================================
+   NEW: SERVICES SECTION (DARK STYLE)
+   ========================================= */
+.services-section {
+  padding: 100px 10%;
+  background-color: #121212; /* Warna dasar gelap sesuai seleramu */
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.service-card {
+  padding: 40px 30px;
+  background: #1a1a1a; /* Warna card lebih terang sedikit dari background */
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: #3498db; /* Aksen biru sesuai tema */
+  background: #242424;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.service-card i {
+  font-size: 3rem;
+  color: #3498db;
+  margin-bottom: 25px;
+  transition: 0.3s;
+}
+
+.service-card:hover i {
+  transform: scale(1.1);
+}
+
+.service-card h3 {
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.service-card p {
+  color: #bdc3c7;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Memastikan subtitle dan title center bekerja */
+.center {
+  text-align: center;
+}
+
+/* =========================================
+   6. CONTACT SECTION 
+   ========================================= */
+.contact-section {
+  padding: 100px 10% 40px;
+  background-color: #121212;
+  color: white;
+  text-align: center;
+}
+
+.contact-desc {
+  color: #bdc3c7;
+  max-width: 600px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 80px;
+}
+
+.contact-card {
+  background: #1a1a1a;
+  padding: 35px 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+  border: 1px solid #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-card i {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #3498db;
+  transition: 0.3s;
+}
+
+.contact-card:hover {
+  transform: translateY(-10px);
+  background: #242424;
+  border-color: #3498db;
+}
+
+.contact-card.instagram:hover i {
+  color: #e1306c;
+}
+.contact-card.github:hover i {
+  color: #f0f6fc;
+}
+
+.simple-footer {
+  border-top: 1px solid #333;
+  padding-top: 40px;
+  color: #7f8c8d;
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   7. ANIMATIONS & RESPONSIVE 
+   ========================================= */
+.fade-in {
+  animation: fadeIn 1s ease forwards;
+}
+.fade-in-delay-1 {
+  opacity: 0;
+  animation: fadeIn 1s ease 0.3s forwards;
+}
+.fade-in-delay-2 {
+  opacity: 0;
+  animation: fadeIn 1s ease 0.6s forwards;
+}
+.fade-in-delay-3 {
+  opacity: 0;
+  animation: fadeIn 1s ease 0.9s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 992px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+
+@media (max-width: 850px) {
+  .project-content,
+  .project-content.invert {
+    grid-template-columns: 1fr;
+    direction: ltr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  .hero-btns {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

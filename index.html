@@ -3,41 +3,281 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nama Kamu | Web Developer Portfolio</title>
+    <title>Nama Kamup | Web Developer Portfolio</title>
     <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
   </head>
   <body>
-    <nav>
-      <div class="logo">Portofolio</div>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#projects">Proyek</a></li>
-        <li><a href="#contact">Kontak</a></li>
-      </ul>
-    </nav>
+    <div class="fab-wrapper">
+      <a href="#contact" class="fab-item item-3">
+        <span class="fab-label">Contact</span>
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="#projects" class="fab-item item-2">
+        <span class="fab-label">Projects</span>
+        <i class="fas fa-code"></i>
+      </a>
+      <a href="#home" class="fab-item item-1">
+        <span class="fab-label">Home</span>
+        <i class="fas fa-home"></i>
+      </a>
+
+      <div class="fab-main">
+        <i class="fas fa-plus"></i>
+      </div>
+    </div>
 
     <section id="home" class="hero">
-      <h1>Halo, Saya [Nama Kamu]</h1>
-      <p>
-        Seorang Web Developer yang berfokus pada solusi kreatif dan efisien.
-      </p>
-    </section>
-
-    <section id="projects">
-      <h2>Proyek Saya</h2>
-      <div class="project-grid">
-        <div class="project-card">
-          <h3>Nama Proyek 1</h3>
-          <p>
-            Deskripsi singkat teknologi yang digunakan (misal: HTML, CSS, JS).
+      <div class="hero-container">
+        <div class="hero-content">
+          <h4 class="fade-in">Halo, Selamat Datang!</h4>
+          <h1 class="fade-in-delay-1">
+            P O R T O <span class="highlight">F O L I O</span>
+          </h1>
+          <p class="fade-in-delay-2">
+            Seorang <strong>Web Developer</strong> &
+            <strong>Game Enthusiast</strong>. Fokus pada pembuatan sistem yang
+            efisien dan interaktif.
           </p>
+          <div class="hero-btns fade-in-delay-3">
+            <a href="#projects" class="btn-primary">Lihat Proyek</a>
+            <a href="#contact" class="btn-outline">Hubungi Saya</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <h2>Hubungi Saya</h2>
-      <p>Email: emailkamu@example.com</p>
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <div class="about-summary">
+          <h4 class="section-subtitle">Tentang Saya</h4>
+          <h2 class="section-title">
+            Membangun Solusi Digital dengan
+            <span class="highlight">Presisi</span>
+          </h2>
+          <p>
+            Saya adalah seorang Web Developer yang antusias dalam menggabungkan
+            estetika desain dengan fungsionalitas kode. Dengan latar belakang
+            pendidikan IT, saya fokus pada pengembangan sistem yang tidak hanya
+            terlihat bagus, tetapi juga berperforma tinggi.
+          </p>
+          <p>
+            Keahlian utama saya meliputi pengembangan antarmuka pengguna
+            (Frontend) dan logika backend sederhana. Saya percaya bahwa setiap
+            baris kode harus memiliki tujuan untuk memberikan pengalaman
+            pengguna yang terbaik.
+          </p>
+        </div>
+
+        <div class="about-details">
+          <div class="detail-group">
+            <h3><i class="fas fa-briefcase"></i> Pengalaman</h3>
+            <div class="experience-item">
+              <span class="year">2024 - Sekarang</span>
+              <p>
+                <strong>Freelance Web Developer</strong> - Fokus pada pembuatan
+                landing page dan sistem UI kustom.
+              </p>
+            </div>
+            <div class="experience-item">
+              <span class="year">2023 - 2024</span>
+              <p>
+                <strong>Junior Game Dev (Project-based)</strong> - Mengembangkan
+                sistem FSM dan AI dasar untuk NPC dalam game 2D.
+              </p>
+            </div>
+          </div>
+
+          <div class="detail-group">
+  <h3><i class="fas fa-laptop-code"></i> Tech Stack & Software</h3>
+  
+  <div class="software-category">
+    <p class="category-title">Web Development</p>
+    <div class="software-icons">
+      <div class="soft-item" title="HTML5"><i class="fab fa-html5"></i></div>
+      <div class="soft-item" title="CSS3"><i class="fab fa-css3-alt"></i></div>
+      <div class="soft-item" title="JavaScript"><i class="fab fa-js"></i></div>
+      <div class="soft-item" title="VS Code"><i class="fas fa-file-code"></i></div>
+    </div>
+  </div>
+
+  <div class="software-category">
+    <p class="category-title">Game Development</p>
+    <div class="software-icons">
+      <div class="soft-item" title="Godot Engine"><i class="fas fa-gamepad"></i></div>
+      <div class="soft-item" title="GDScript"><i class="fas fa-scroll"></i></div>
+      <div class="soft-item" title="Aseprite/Pixel Art"><i class="fas fa-palette"></i></div>
+      <div class="soft-item" title="Git/GitHub"><i class="fab fa-github"></i></div>
+    </div>
+  </div>
+</div>
+    </section>
+
+    <section id="projects" class="projects-section">
+  <div class="container">
+    <h4 class="section-subtitle center">Portfolio</h4>
+    <h2 class="section-title center">Proyek <span class="highlight">Terpilih</span></h2>
+    
+    <div class="projects-container">
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project1.png" alt="Dream Forest">
+        </div>
+        <div class="project-info">
+          <h3>Dream Forest</h3>
+          <p>Game adventure dengan sistem FSM NPC.</p>
+          <div class="tech-stack"><span>Godot</span><span>GDScript</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project2.png" alt="Blackboar AI">
+        </div>
+        <div class="project-info">
+          <h3>Blackboar AI</h3>
+          <p>Sistem AI Patrol & Chase musuh utama.</p>
+          <div class="tech-stack"><span>AI Logic</span><span>State</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project3.png" alt="Web E-Commerce">
+        </div>
+        <div class="project-info">
+          <h3>Web E-Commerce</h3>
+          <p>Landing page responsif dengan integrasi API.</p>
+          <div class="tech-stack"><span>HTML</span><span>JS</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project4.png" alt="Smallbee Boss">
+        </div>
+        <div class="project-info">
+          <h3>Smallbee Boss</h3>
+          <p>Mekanik boss fight dengan pattern unik.</p>
+          <div class="tech-stack"><span>Godot</span><span>Animation</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project5.png" alt="Inventory System">
+        </div>
+        <div class="project-info">
+          <h3>Inventory UI</h3>
+          <p>Sistem management item menggunakan Resource.</p>
+          <div class="tech-stack"><span>UI/UX</span><span>GDScript</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-image">
+          <img src="assets/images/project6.png" alt="Dialogue System">
+        </div>
+        <div class="project-info">
+          <h3>Dialogue System</h3>
+          <p>Sistem percakapan NPC interaktif.</p>
+          <div class="tech-stack"><span>CanvasLayer</span><span>Godot</span></div>
+          <a href="#" class="btn-small">Detail</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="services" class="services-section">
+  <div class="container">
+    <h4 class="section-subtitle center">Layanan</h4>
+    <h2 class="section-title center">Apa Yang Bisa Saya <span class="highlight">Kerjakan?</span></h2>
+    
+    <div class="services-grid">
+      <div class="service-card">
+        <i class="fas fa-laptop-code"></i>
+        <h3>Web Development</h3>
+        <p>Membangun website yang responsif, modern, dan interaktif menggunakan teknologi web terbaru untuk performa maksimal.</p>
+      </div>
+      
+      <div class="service-card">
+        <i class="fas fa-gamepad"></i>
+        <h3>Game Development</h3>
+        <p>Implementasi logika game 2D di Godot Engine, mulai dari sistem FSM NPC, AI musuh, hingga mekanik gameplay yang kompleks.</p>
+      </div>
+      
+      <div class="service-card">
+        <i class="fas fa-swatchbook"></i>
+        <h3>UI/UX Implementation</h3>
+        <p>Mengubah desain visual menjadi antarmuka fungsional, baik itu Dashboard Web maupun HUD/UI sistem di dalam game.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="contact-section">
+      <div class="contact-container">
+        <h4 class="section-subtitle center">Mari Terhubung</h4>
+        <h2 class="section-title center">
+          Hubungi <span class="highlight">Saya</span>
+        </h2>
+        <p class="contact-desc">
+          Tertarik untuk berkolaborasi atau sekadar bertanya tentang proyek game
+          dan web saya? Silakan hubungi melalui platform di bawah ini.
+        </p>
+
+        <div class="contact-grid">
+          <a href="mailto:emailkamu@example.com" class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+            <p>emailkamu@example.com</p>
+          </a>
+
+          <a
+            href="https://wa.me/6281234567890"
+            target="_blank"
+            class="contact-card"
+          >
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+            <p>+62 812-3456-7890</p>
+          </a>
+
+          <a
+            href="https://instagram.com/usernamekamu"
+            target="_blank"
+            class="contact-card instagram"
+          >
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+            <p>@usernamekamu</p>
+          </a>
+
+          <a
+            href="https://github.com/usernamekamu"
+            target="_blank"
+            class="contact-card github"
+          >
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+            <p>github.com/username</p>
+          </a>
+        </div>
+
+        <footer class="simple-footer">
+          <p>&copy; 2026 [Nama Kamu]. Built with HTML, CSS, & JS.</p>
+        </footer>
+      </div>
     </section>
 
     <script src="script.js"></script>

@@ -32,7 +32,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: radial-gradient(circle at center, #1e272e 0%, #121212 100%);
+  background: #3498db;
   text-align: center;
   padding: 0 20px;
 }
@@ -42,7 +42,7 @@ body {
 }
 
 .hero-content h4 {
-  color: #3498db;
+  color: #ffffff;
   text-transform: uppercase;
   letter-spacing: 3px;
   margin-bottom: 15px;
@@ -56,12 +56,12 @@ body {
 }
 
 .highlight {
-  color: #3498db;
+  color: #ffffff;
 }
 
 .hero-content p {
   font-size: 1.1rem;
-  color: #bdc3c7;
+  color: #ffffff;
   margin-bottom: 35px;
   max-width: 600px;
   margin-left: auto;
@@ -86,13 +86,14 @@ body {
 .btn-primary {
   background: #3498db;
   color: white;
-  border: 2px solid #3498db;
+  border: 2px solid #ffffff;
 }
 
 .btn-primary:hover {
-  background: #2980b9;
+  background: #ffffff;
   transform: translateY(-3px);
-  box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  color: #121212;
 }
 
 .btn-outline {
@@ -105,6 +106,7 @@ body {
   background: #ffffff;
   color: #121212;
   transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
 }
 
 /* =========================================
@@ -221,6 +223,17 @@ body {
   line-height: 1.8;
 }
 
+.about-action {
+  margin-top: 30px;
+}
+
+/* Memastikan tombol About Us konsisten dengan btn-primary yang sudah ada */
+.about-action .btn-primary {
+  display: inline-block;
+  /* Tambahan transisi halus */
+  transition: all 0.3s ease;
+}
+
 .detail-group {
   margin-bottom: 40px;
 }
@@ -294,80 +307,107 @@ body {
 }
 
 /* =========================================
-   5. PROJECT SECTION 
+   5. PROJECT SECTION (GRID 3 COLUMN)
    ========================================= */
 .projects-section {
-  padding: 80px 0;
+  padding: 100px 10%;
   background-color: #121212;
-  overflow: hidden;
 }
 
-.center {
-  text-align: center;
-}
-
-.projects-container {
-  display: flex;
-  gap: 25px;
-  padding: 40px 10%;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-.projects-container::-webkit-scrollbar {
-  display: none;
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Membuat 3 kolom sama besar */
+  gap: 30px; /* Jarak antar kotak */
+  margin-top: 50px;
 }
 
 .project-card {
-  min-width: calc(33.333% - 20px);
   background: #1a1a1a;
   border-radius: 20px;
   border: 1px solid #333;
-  scroll-snap-align: center;
-  transition: transform 0.3s ease, border-color 0.3s ease;
-  display: flex;
-  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.4s ease;
 }
 
 .project-card:hover {
-  border-color: #3498db;
-  transform: translateY(-5px);
-}
-
-.project-image {
-  width: 100%;
-  height: 220px;
+  border-color: #1FE9FF; /* Highlight Cyan saat hover */
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(31, 233, 255, 0.1);
 }
 
 .project-image img {
   width: 100%;
-  height: 100%;
+  height: 220px;
   object-fit: cover;
-  border-top-left-radius: 20px;
-  border-top-right-radius: 20px;
+  transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.1); /* Efek zoom tipis pada gambar */
 }
 
 .project-info {
-  padding: 20px;
-  flex-grow: 1;
-  display: flex;
-  flex-direction: column;
+  padding: 25px;
 }
 
 .project-info h3 {
+  color: #ffffff;
   margin-bottom: 10px;
+  font-size: 1.4rem;
 }
 
 .project-info p {
+  color: #C4C4C4;
   font-size: 0.9rem;
-  color: #bdc3c7;
-  margin-bottom: 15px;
-  flex-grow: 1;
+  margin-bottom: 20px;
 }
 
+.tech-stack {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tech-stack span {
+  background: rgba(31, 233, 255, 0.05);
+  color: #1FE9FF;
+  border: 1px solid rgba(31, 233, 255, 0.3);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.btn-small {
+  text-decoration: none;
+  color: #008493;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn-small:hover {
+  letter-spacing: 2px;
+  color: #000000;
+}
+
+/* Responsif untuk Tablet dan HP */
+@media (max-width: 992px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom di tablet */
+  }
+}
+
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr; /* 1 kolom di HP */
+  }
+  .projects-section {
+    padding: 80px 5%;
+  }
+}
 /* Tambahan styling untuk tag tech dan tombol */
 .tech-stack {
   display: flex;
@@ -398,7 +438,7 @@ body {
 }
 
 .btn-small:hover {
-  background: #2980b9;
+  background: #ffffff;
 }
 
 /* RESPONSIVE: Tablet & HP */
@@ -476,15 +516,15 @@ body {
 }
 
 .btn-small {
-  color: #3498db;
+  color: #ffffff;
   text-decoration: none;
   font-weight: bold;
-  border-bottom: 2px solid transparent;
+  border: 2px solid;
   transition: 0.3s;
 }
 
 .btn-small:hover {
-  border-bottom: 2px solid #3498db;
+  border-bottom: 2px solid #ffffff;
 }
 
 /* =========================================
@@ -672,4 +712,91 @@ body {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.about-page {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.about-page .section-title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+/* Styling agar tombol About Us punya ruang lega */
+.services-action.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Tambahkan jarak yang lebih besar */
+  margin-top: 50px;    /* Jarak dari teks paragraf di atasnya */
+  margin-bottom: 20px; /* Jarak ke elemen di bawahnya */
+  padding: 20px 0;    /* Memberi ruang kosong di sekitar tombol */
+  width: 100%;
+}
+
+/* Sedikit tambahan agar tombolnya terlihat lebih kokoh */
+.services-action .btn-primary {
+  padding: 16px 45px; /* Memperlebar ukuran tombol agar lebih proporsional */
+  letter-spacing: 2px;
+}
+
+/* ========================================= 
+   PROJECTS PAGE STYLING (9 KOTAK)
+   ========================================= */ 
+.projects-page-header {
+    padding: 60px 0;
+}
+
+.projects-full-grid {
+    padding-bottom: 100px;
+}
+
+/* Memastikan grid selalu 3 kolom di desktop */
+.projects-full-grid .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Detail tambahan di dalam kartu proyek */
+.project-cat {
+    font-size: 0.7rem;
+    color: #1FE9FF;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.project-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+.project-info p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #C4C4C4;
+}
+
+/* Penyesuaian Responsif */
+@media (max-width: 1024px) {
+    .projects-full-grid .projects-grid {
+        grid-template-columns: repeat(2, 1fr); /* Jadi 2 kolom di tablet */
+    }
+}
+
+@media (max-width: 700px) {
+    .projects-full-grid .projects-grid {
+        grid-template-columns: 1fr; /* Jadi 1 kolom di HP */
+    }
+    .projects-page-header .section-title {
+        font-size: 2.2rem;
+    }
 }

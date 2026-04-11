@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us | My Portfolio</title>
+    <title>About Me | My Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,25 +16,232 @@
     <section class="about-page">
       <div
         class="container"
-        style="max-width: 800px; margin: 0 auto; padding: 50px 20px"
+        style="max-width: 1000px; margin: 0 auto; padding: 50px 20px"
       >
-        <h4 class="section-subtitle">More Info</h4>
+        <h4 class="section-subtitle">Biography</h4>
         <h1 class="section-title">
-          Tentang <span class="highlight">Kami</span>
+          Tentang <span class="highlight">Saya</span>
         </h1>
 
-        <p style="margin-bottom: 20px; font-size: 1.1rem">
-          Ini adalah halaman khusus <strong>About Us</strong>. Di sini kamu bisa
-          menuliskan visi, misi, atau cerita lebih dalam mengenai perjalanan
-          kariermu di dunia IT dan Game Development.
-        </p>
+        <div
+          class="about-main-wrapper"
+          style="
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 50px;
+            margin-top: 40px;
+          "
+        >
+          <div class="about-left">
+            <p style="margin-bottom: 20px; font-size: 1.1rem; color: #bdc3c7">
+              Halo! Saya adalah seorang <strong>Website Developer</strong> dan
+              <strong>Game Developer</strong> yang berbasis di Indonesia.
+              Perjalanan saya dimulai dari rasa penasaran bagaimana sebuah game
+              bekerja, yang akhirnya membawa saya mendalami
+              <strong>Godot Engine</strong> dan pengembangan web modern.
+            </p>
+            <p style="margin-bottom: 30px; color: #bdc3c7">
+              Saya percaya bahwa teknologi haruslah efisien dan menyenangkan
+              untuk digunakan. Fokus utama saya saat ini adalah membangun sistem
+              AI musuh yang cerdas di game serta antarmuka web yang responsif.
+            </p>
 
-        <p style="margin-bottom: 30px">
-          Gunakan section ini untuk menjelaskan detail teknis yang tidak sempat
-          dibahas di halaman depan.
-        </p>
+            <h3 style="color: #1fe9ff; margin-bottom: 20px">
+              <i class="fas fa-graduation-cap"></i> Pendidikan
+            </h3>
+            <div
+              class="edu-item"
+              style="
+                border-left: 2px solid #1fe9ff;
+                padding-left: 20px;
+                margin-bottom: 20px;
+              "
+            >
+              <span style="color: #1fe9ff; font-weight: bold; font-size: 0.8rem"
+                >2021 - SEKARANG</span
+              >
+              <p>
+                <strong>Teknik Informatika</strong> - Mempelajari struktur data,
+                algoritma, dan rekayasa perangkat lunak.
+              </p>
+            </div>
+          </div>
 
-        <a href="index.html" class="btn-outline">Kembali ke Beranda</a>
+          <div class="about-right">
+            <h3 style="color: #1fe9ff; margin-bottom: 20px">
+              <i class="fas fa-chart-line"></i> Technical Skills
+            </h3>
+
+            <div class="skill-stat" style="margin-bottom: 20px">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 5px;
+                "
+              >
+                <span>HTML/CSS/JS</span><span>90%</span>
+              </div>
+              <div
+                style="
+                  background: #1a1a1a;
+                  height: 8px;
+                  border-radius: 10px;
+                  border: 1px solid #333;
+                "
+              >
+                <div
+                  style="
+                    background: #1fe9ff;
+                    width: 90%;
+                    height: 100%;
+                    box-shadow: 0 0 10px #1fe9ff66;
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="skill-stat" style="margin-bottom: 20px">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 5px;
+                "
+              >
+                <span>Godot & GDScript</span><span>85%</span>
+              </div>
+              <div
+                style="
+                  background: #1a1a1a;
+                  height: 8px;
+                  border-radius: 10px;
+                  border: 1px solid #333;
+                "
+              >
+                <div
+                  style="
+                    background: #1fe9ff;
+                    width: 85%;
+                    height: 100%;
+                    box-shadow: 0 0 10px #1fe9ff66;
+                  "
+                ></div>
+              </div>
+            </div>
+
+            <div class="skill-stat" style="margin-bottom: 20px">
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 5px;
+                "
+              >
+                <span>Game Logic/FSM</span><span>95%</span>
+              </div>
+              <div
+                style="
+                  background: #1a1a1a;
+                  height: 8px;
+                  border-radius: 10px;
+                  border: 1px solid #333;
+                "
+              >
+                <div
+                  style="
+                    background: #1fe9ff;
+                    width: 95%;
+                    height: 100%;
+                    box-shadow: 0 0 10px #1fe9ff66;
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 50px; text-align: center">
+          <a href="index.html" class="floating-home">
+            <i class="fas fa-home"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="tools-arsenal"
+      style="padding: 60px 0; background: #0f0f0f; border-top: 1px solid #222"
+    >
+      <div
+        class="container"
+        style="max-width: 1000px; margin: 0 auto; padding: 0 20px"
+      >
+        <h4 class="section-subtitle center">Technical Arsenal</h4>
+        <h2 class="section-title center">
+          Tools yang Saya <span class="highlight">Gunakan</span>
+        </h2>
+
+        <div
+          class="arsenal-grid"
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+          "
+        >
+          <div class="arsenal-card">
+            <div class="arsenal-header">
+              <i class="fas fa-code-branch"></i>
+              <h3>Development</h3>
+            </div>
+            <div class="arsenal-icons">
+              <div class="tool-tag"><i class="fab fa-html5"></i> HTML5</div>
+              <div class="tool-tag"><i class="fab fa-css3-alt"></i> CSS3</div>
+              <div class="tool-tag"><i class="fab fa-js"></i> JavaScript</div>
+              <div class="tool-tag">
+                <i class="fab fa-github"></i> Git/GitHub
+              </div>
+            </div>
+          </div>
+
+          <div class="arsenal-card">
+            <div class="arsenal-header">
+              <i class="fas fa-gamepad"></i>
+              <h3>Game Engine</h3>
+            </div>
+            <div class="arsenal-icons">
+              <div class="tool-tag">
+                <i class="fas fa-ghost"></i> Godot Engine
+              </div>
+              <div class="tool-tag"><i class="fas fa-scroll"></i> GDScript</div>
+              <div class="tool-tag"><i class="fas fa-cube"></i> 2D Physics</div>
+              <div class="tool-tag"><i class="fas fa-robot"></i> FSM Logic</div>
+            </div>
+          </div>
+
+          <div class="arsenal-card">
+            <div class="arsenal-header">
+              <i class="fas fa-paint-brush"></i>
+              <h3>Software</h3>
+            </div>
+            <div class="arsenal-icons">
+              <div class="tool-tag">
+                <i class="fas fa-terminal"></i> VS Code
+              </div>
+              <div class="tool-tag">
+                <i class="fas fa-palette"></i> Aseprite
+              </div>
+              <div class="tool-tag">
+                <i class="fas fa-vector-square"></i> Figma
+              </div>
+              <div class="tool-tag">
+                <i class="fas fa-images"></i> Photoshop
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

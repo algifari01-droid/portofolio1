@@ -3,52 +3,59 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>All Projects | My Portfolio</title>
+    <title>Projects Showcase | My Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body style="padding-top: 120px">
-    <section class="projects-page-header center">
+  <body style="padding-top: 100px; background-color: #0a0a0a; color: #fff">
+    <section class="projects-page-header center" style="padding: 60px 20px">
       <div class="container">
-        <h4 class="section-subtitle fade-in">Showcase</h4>
-        <h1 class="section-title fade-in-delay-1">
+        <h4
+          class="section-subtitle fade-in"
+          style="color: #1fe9ff; letter-spacing: 2px"
+        >
+          PORTFOLIO
+        </h4>
+        <h1
+          class="section-title fade-in-delay-1"
+          style="font-size: 3rem; margin: 10px 0"
+        >
           Koleksi <span class="highlight">Proyek</span>
         </h1>
         <p
           class="fade-in-delay-2"
-          style="max-width: 700px; margin: 20px auto; color: #c4c4c4"
+          style="max-width: 600px; margin: 0 auto; color: #c4c4c4"
         >
-          Eksplorasi mendalam dari hasil karya saya dalam pengembangan game
-          engine Godot dan solusi berbasis web.
+          Daftar lengkap 30 karya terpilih dalam pengembangan game engine Godot
+          dan solusi website modern.
         </p>
       </div>
     </section>
 
-    <section class="projects-full-grid">
+    <section class="projects-section">
       <div
         class="container"
-        style="max-width: 1200px; margin: 0 auto; padding: 20px"
+        style="max-width: 1200px; margin: 0 auto; padding: 0 20px"
       >
         <div class="projects-grid">
           <div class="project-card">
             <div class="project-image">
-              <img src="assets/images/project1.png" alt="Project 1" />
+              <img src="assets/images/project1.png" alt="Dream Forest" />
             </div>
             <div class="project-info">
-              <span class="project-cat">Game Development</span>
               <h3>Dream Forest</h3>
               <p>
-                Implementasi AI NPC dengan State Machine yang kompleks. Termasuk
-                sistem patroli, deteksi pemain, dan animasi otomatis.
+                Implementasi AI NPC dengan State Machine kompleks dan sistem
+                patroli otomatis.
               </p>
               <div class="tech-stack">
                 <span>Godot</span><span>GDScript</span>
@@ -58,53 +65,455 @@
 
           <div class="project-card">
             <div class="project-image">
-              <img src="assets/images/project2.png" alt="Project 2" />
+              <img src="assets/images/project2.png" alt="Blackboar AI" />
             </div>
             <div class="project-info">
-              <span class="project-cat">AI Logic</span>
               <h3>Blackboar AI</h3>
               <p>
-                Sistem perilaku musuh yang agresif. Mengoptimalkan navigasi mesh
-                dan transisi antar animasi saat menyerang.
+                Eksperimen logika AI musuh untuk navigasi mesh dan deteksi area
+                pandang pemain.
               </p>
               <div class="tech-stack">
-                <span>FSM</span><span>Optimization</span>
+                <span>Game Logic</span><span>Godot</span>
               </div>
             </div>
           </div>
 
           <div class="project-card">
             <div class="project-image">
-              <img src="assets/images/project3.png" alt="Project 3" />
+              <img src="assets/images/project3.png" alt="Smallbee Boss" />
             </div>
             <div class="project-info">
-              <span class="project-cat">Web Design</span>
-              <h3>E-Commerce UI</h3>
-              <p>
-                Landing page modern dengan fitur filter produk dinamis dan
-                integrasi keranjang belanja berbasis JavaScript.
-              </p>
-              <div class="tech-stack">
-                <span>HTML5</span><span>CSS Grid</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/images/project4.png" alt="Project 4" />
-            </div>
-            <div class="project-info">
-              <span class="project-cat">Game Mechanics</span>
               <h3>Smallbee Boss</h3>
-              <p>Mekanik boss fight dengan 3 fase serangan yang</p>
+              <p>
+                Mekanik boss fight dengan 3 fase serangan yang berbeda dan
+                sistem partikel.
+              </p>
+              <div class="tech-stack"><span>Godot</span><span>VFX</span></div>
             </div>
           </div>
-        </div>
-        <div style="text-align: center; width: 100%; margin-top: 30px">
-          <a href="index.html" class="btn-outline">Kembali ke Beranda</a>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project4.png" alt="Coin System" />
+            </div>
+            <div class="project-info">
+              <h3>Global Economy</h3>
+              <p>
+                Sistem GameManager untuk mengelola koin, skor, dan data
+                persistent antar level.
+              </p>
+              <div class="tech-stack">
+                <span>Singleton</span><span>Data</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project5.png" alt="Player Physics" />
+            </div>
+            <div class="project-info">
+              <h3>Player Physics</h3>
+              <p>
+                Optimasi pergerakan KinematicBody2D untuk feeling platformer
+                yang responsif.
+              </p>
+              <div class="tech-stack">
+                <span>Physics</span><span>Godot</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project6.png" alt="Inventory UI" />
+            </div>
+            <div class="project-info">
+              <h3>Inventory System</h3>
+              <p>
+                Sistem manajemen item berbasis slot dengan fitur drag-and-drop
+                sederhana.
+              </p>
+              <div class="tech-stack">
+                <span>UI Design</span><span>GDScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project7.png" alt="Parallax BG" />
+            </div>
+            <div class="project-info">
+              <h3>Parallax Forest</h3>
+              <p>
+                Teknik layering background 7 lapis untuk menciptakan kedalaman
+                dunia 2D.
+              </p>
+              <div class="tech-stack">
+                <span>Visual</span><span>Godot</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project8.png" alt="Dialogue System" />
+            </div>
+            <div class="project-info">
+              <h3>NPC Dialogue</h3>
+              <p>
+                Sistem percakapan dinamis dengan typewriter effect dan pilihan
+                jawaban.
+              </p>
+              <div class="tech-stack"><span>JSON</span><span>Logic</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project9.png" alt="Save System" />
+            </div>
+            <div class="project-info">
+              <h3>Save & Load</h3>
+              <p>
+                Implementasi penyimpanan data game menggunakan enkripsi file
+                .save sederhana.
+              </p>
+              <div class="tech-stack">
+                <span>Security</span><span>Data</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/project10.png" alt="VFX Particle" />
+            </div>
+            <div class="project-info">
+              <h3>Magic Particles</h3>
+              <p>
+                Koleksi efek partikel untuk serangan sihir dan ledakan di dalam
+                game.
+              </p>
+              <div class="tech-stack"><span>VFX</span><span>Godot</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web1.png" alt="Portfolio" />
+            </div>
+            <div class="project-info">
+              <h3>Neon Portfolio</h3>
+              <p>
+                Website portofolio pribadi dengan tema Cyberpunk menggunakan
+                HTML murni.
+              </p>
+              <div class="tech-stack"><span>HTML5</span><span>CSS3</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web2.png" alt="E-Commerce" />
+            </div>
+            <div class="project-info">
+              <h3>Cyber Store</h3>
+              <p>
+                Landing page e-commerce futuristik dengan animasi kartu produk
+                yang halus.
+              </p>
+              <div class="tech-stack"><span>JS</span><span>Grid</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web3.png" alt="Dashboard" />
+            </div>
+            <div class="project-info">
+              <h3>Admin Panel</h3>
+              <p>
+                Desain dashboard manajemen data dengan grafik interaktif
+                berbasis CSS.
+              </p>
+              <div class="tech-stack">
+                <span>Dashboard</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web4.png" alt="Login Page" />
+            </div>
+            <div class="project-info">
+              <h3>Secure Login</h3>
+              <p>
+                Halaman autentikasi dengan validasi real-time menggunakan
+                JavaScript.
+              </p>
+              <div class="tech-stack">
+                <span>Validation</span><span>JS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web5.png" alt="Calculator" />
+            </div>
+            <div class="project-info">
+              <h3>Scientific Calc</h3>
+              <p>
+                Aplikasi kalkulator berbasis web dengan fungsi matematika
+                kompleks.
+              </p>
+              <div class="tech-stack"><span>Logic</span><span>Web</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web6.png" alt="Weather App" />
+            </div>
+            <div class="project-info">
+              <h3>Weather API</h3>
+              <p>
+                Implementasi pemanggilan API cuaca dunia dengan tampilan
+                dinamis.
+              </p>
+              <div class="tech-stack"><span>API</span><span>JSON</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web7.png" alt="Music Player" />
+            </div>
+            <div class="project-info">
+              <h3>Cyber Music</h3>
+              <p>
+                Pemutar musik berbasis web dengan visualizer bar sederhana di
+                bagian bawah.
+              </p>
+              <div class="tech-stack"><span>Audio</span><span>JS</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web8.png" alt="Chat UI" />
+            </div>
+            <div class="project-info">
+              <h3>Realtime Chat</h3>
+              <p>
+                Desain antarmuka aplikasi pesan instan dengan fokus pada
+                readability.
+              </p>
+              <div class="tech-stack">
+                <span>Messaging</span><span>UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web9.png" alt="To Do List" />
+            </div>
+            <div class="project-info">
+              <h3>Task Master</h3>
+              <p>
+                Aplikasi pengelola tugas harian dengan fitur local storage
+                browser.
+              </p>
+              <div class="tech-stack"><span>Storage</span><span>JS</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/web10.png" alt="SEO Tool" />
+            </div>
+            <div class="project-info">
+              <h3>SEO Analyzer</h3>
+              <p>
+                Alat sederhana untuk mengecek meta tag dan struktur heading
+                website.
+              </p>
+              <div class="tech-stack"><span>SEO</span><span>Tool</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp1.png" alt="Pathfinding" />
+            </div>
+            <div class="project-info">
+              <h3>A* Pathfinding</h3>
+              <p>
+                Visualisasi algoritma pencarian jalan terpendek di dalam grid
+                2D.
+              </p>
+              <div class="tech-stack">
+                <span>Algorithm</span><span>AI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp2.png" alt="Raycast" />
+            </div>
+            <div class="project-info">
+              <h3>Raycast Light</h3>
+              <p>
+                Eksperimen sistem pencahayaan 2D menggunakan Raycast di Godot
+                Engine.
+              </p>
+              <div class="tech-stack">
+                <span>Light</span><span>Physics</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp3.png" alt="Shaders" />
+            </div>
+            <div class="project-info">
+              <h3>Water Shader</h3>
+              <p>
+                Pembuatan shader air distorsi menggunakan bahasa shading Godot.
+              </p>
+              <div class="tech-stack">
+                <span>Shader</span><span>Visual</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp4.png" alt="Procedural" />
+            </div>
+            <div class="project-info">
+              <h3>Map Generator</h3>
+              <p>
+                Eksperimen pembuatan level secara prosedural berbasis tilemap.
+              </p>
+              <div class="tech-stack">
+                <span>Procedural</span><span>Godot</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp5.png" alt="Camera" />
+            </div>
+            <div class="project-info">
+              <h3>Camera Shake</h3>
+              <p>
+                Sistem guncangan kamera dinamis berdasarkan intensitas ledakan.
+              </p>
+              <div class="tech-stack">
+                <span>Camera</span><span>Logic</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp6.png" alt="Input" />
+            </div>
+            <div class="project-info">
+              <h3>Combo System</h3>
+              <p>
+                Logika pendeteksi input berurutan untuk melakukan jurus combo.
+              </p>
+              <div class="tech-stack"><span>Input</span><span>FSM</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp7.png" alt="Mobile" />
+            </div>
+            <div class="project-info">
+              <h3>Touch Control</h3>
+              <p>
+                Implementasi joystick virtual untuk kontrol game di perangkat
+                mobile.
+              </p>
+              <div class="tech-stack"><span>Mobile</span><span>UI</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp8.png" alt="Sound" />
+            </div>
+            <div class="project-info">
+              <h3>Audio Reverb</h3>
+              <p>
+                Eksperimen efek suara lingkungan (gua/ruangan) di Godot Engine.
+              </p>
+              <div class="tech-stack"><span>Audio</span><span>Mixer</span></div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp9.png" alt="Performance" />
+            </div>
+            <div class="project-info">
+              <h3>Obj Pooling</h3>
+              <p>
+                Optimasi memori dengan sistem recycle object (peluru/musuh).
+              </p>
+              <div class="tech-stack">
+                <span>Optimize</span><span>Data</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-image">
+              <img src="assets/images/exp10.png" alt="Final" />
+            </div>
+            <div class="project-info">
+              <h3>Project Finale</h3>
+              <p>
+                Integrasi seluruh modul menjadi satu template game siap pakai.
+              </p>
+              <div class="tech-stack">
+                <span>Framework</span><span>Final</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <a href="index.html" class="floating-home">
+      <i class="fas fa-home"></i>
+    </a>
+
+    <footer
+      class="center"
+      style="
+        padding: 60px 20px;
+        border-top: 1px solid #1a1a1a;
+        margin-top: 50px;
+      "
+    >
+      <p style="color: #666">
+        &copy; 2026 Portofolio. Built with HTML, CSS, & JS.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>

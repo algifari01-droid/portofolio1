@@ -3,123 +3,203 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Services | My Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap"
-      rel="stylesheet"
-    />
+    <title>Our Services | Professional Solutions</title>
     <link rel="stylesheet" href="style.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
   </head>
-  <body style="padding-top: 100px">
-    <nav class="navbar-top">
-      <ul class="nav-container">
-        <li><a href="index.html#home" class="nav-link">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="index.html#projects" class="nav-link">Projects</a></li>
-        <li><a href="services.html" class="nav-link">Services</a></li>
-        <li><a href="index.html#contact" class="nav-link">Contact</a></li>
-      </ul>
-    </nav>
-
-    <section class="page-header center">
+  <body style="padding-top: 100px; background: #0a0a0a; color: #fff">
+    <section class="services-header center" style="padding: 60px 20px">
       <div class="container">
-        <h4 class="section-subtitle fade-in">What I Offer</h4>
-        <h1 class="section-title fade-in-delay-1">
-          Layanan <span class="highlight">Profesional</span>
+        <h4 class="section-subtitle">What I Offer</h4>
+        <h1 class="section-title">
+          Layanan <span class="highlight">Eksklusif</span>
         </h1>
-        <p
-          class="fade-in-delay-2"
-          style="max-width: 600px; margin: 20px auto; color: #c4c4c4"
-        >
-          Menyediakan solusi digital kreatif mulai dari pengembangan website
-          hingga mekanik game yang kompleks.
+        <p style="max-width: 600px; margin: 20px auto; color: #bdc3c7">
+          Solusi digital lengkap untuk kebutuhan Web dan Game Development dengan
+          standar performa tinggi.
         </p>
       </div>
     </section>
 
-    <section class="services-detail-list">
+    <section class="services-main">
       <div
         class="container"
-        style="max-width: 1100px; margin: 0 auto; padding: 50px 20px"
+        style="max-width: 1100px; margin: 0 auto; padding: 0 20px"
       >
-        <div class="service-long-card">
-          <div class="service-icon-box">
-            <i class="fas fa-laptop-code"></i>
-          </div>
-          <div class="service-text">
-            <h2>Website Development</h2>
+        <div class="services-grid-v2">
+          <div class="service-card-v2 card-cyan">
+            <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+            <h3>Web Development</h3>
             <p>
-              Membangun website responsif menggunakan teknologi modern (HTML,
-              CSS, JS). Fokus pada kecepatan performa, kemudahan navigasi, dan
-              desain yang profesional.
+              Membangun website modern yang cepat, aman, dan responsif
+              menggunakan teknologi terbaru.
             </p>
-            <ul class="service-tags">
-              <li>Landing Page</li>
-              <li>Company Profile</li>
-              <li>Portfolio Web</li>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> High Performance</li>
+              <li><i class="fas fa-check"></i> SEO Optimized</li>
+              <li><i class="fas fa-check"></i> Mobile Friendly</li>
             </ul>
           </div>
-        </div>
 
-        <div class="service-long-card invert">
-          <div class="service-icon-box">
-            <i class="fas fa-gamepad"></i>
-          </div>
-          <div class="service-text">
-            <h2>Game Programming (Godot)</h2>
+          <div class="service-card-v2 card-blue">
+            <div class="icon-box"><i class="fas fa-gamepad"></i></div>
+            <h3>Game Development</h3>
             <p>
-              Implementasi logika game 2D menggunakan Godot Engine dan GDScript.
-              Ahli dalam membuat sistem AI musuh, sistem inventori, dan mekanik
-              karakter.
+              Pengembangan game 2D di Godot Engine dengan fokus pada mekanik
+              gameplay yang solid.
             </p>
-            <ul class="service-tags">
-              <li>Finite State Machine (FSM)</li>
-              <li>NPC Behavior</li>
-              <li>Bug Fixing</li>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Godot/GDScript</li>
+              <li><i class="fas fa-check"></i> AI Logic</li>
+              <li><i class="fas fa-check"></i> Physics System</li>
             </ul>
           </div>
-        </div>
 
-        <div class="service-long-card">
-          <div class="service-icon-box">
-            <i class="fas fa-search-code"></i>
-          </div>
-          <div class="service-text">
-            <h2>Clean Code & Debugging</h2>
+          <div class="service-card-v2 card-purple">
+            <div class="icon-box"><i class="fas fa-swatchbook"></i></div>
+            <h3>UI/UX Implementation</h3>
             <p>
-              Membantu memperbaiki struktur kode agar lebih rapi, mudah dibaca,
-              dan dikelola. Layanan ini mencakup optimasi script dan pemecahan
-              masalah teknis.
+              Transformasi desain visual menjadi antarmuka interaktif yang
+              memudahkan pengguna.
             </p>
-            <ul class="service-tags">
-              <li>Refactoring</li>
-              <li>Code Review</li>
-              <li>Optimization</li>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Interactive UI</li>
+              <li><i class="fas fa-check"></i> Micro Animation</li>
+              <li><i class="fas fa-check"></i> User Centric</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="cta-section center">
-      <div class="container">
-        <h2 class="section-title">Punya Proyek Menarik?</h2>
-        <p style="margin-bottom: 30px">
-          Mari diskusikan bagaimana saya bisa membantu mewujudkan ide Anda.
-        </p>
-        <a href="index.html#contact" class="btn-primary"
-          >Hubungi Saya Sekarang</a
-        >
+    <div class="container center" style="margin-top: 100px; padding: 0 20px">
+      <h4 class="section-subtitle">Technical Skills</h4>
+      <h2 class="section-title">
+        Detail <span class="highlight">Keahlian</span>
+      </h2>
+      <p style="color: #bdc3c7; max-width: 700px; margin: 15px auto">
+        Berikut adalah spesialisasi teknis dan teknologi yang saya kuasai untuk
+        mendukung proyek besar.
+      </p>
+    </div>
+
+    <section class="mega-services" style="padding-bottom: 100px">
+      <div
+        class="container"
+        style="max-width: 1200px; margin: 0 auto; padding: 40px 20px"
+      >
+        <div class="services-grid-30">
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-code"></i><span>Clean HTML5</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fab fa-css3-alt"></i><span>Advanced CSS</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fab fa-js"></i><span>ES6 JavaScript</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-bug"></i><span>Debugging</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-search"></i><span>SEO Basic</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-tachometer-alt"></i><span>Optimization</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-shield-alt"></i><span>Web Security</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-database"></i><span>Data Logic</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-sync"></i><span>API Integrasi</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-paint-roller"></i><span>UI Styling</span>
+          </div>
+
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-ghost"></i><span>NPC Behavior</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-skull"></i><span>Boss Logic</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-coins"></i><span>Economy System</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-map"></i><span>Level Design</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-running"></i><span>KinematicBody</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-volume-up"></i><span>Audio Manager</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-save"></i><span>Save System</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-keyboard"></i><span>Input Mapping</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-heart"></i><span>Health System</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-bolt"></i><span>Particle FX</span>
+          </div>
+
+          <div class="service-mini-card cyan-glow">
+            <i class="fab fa-github"></i><span>Version Control</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-terminal"></i><span>CLI Tools</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-palette"></i><span>Color Theory</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-vector-square"></i><span>SVG Design</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-file-code"></i><span>Documentation</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-layer-group"></i><span>Asset Manage</span>
+          </div>
+          <div class="service-mini-card purple-glow">
+            <i class="fas fa-clock"></i><span>Efficient Workflow</span>
+          </div>
+          <div class="service-mini-card orange-glow">
+            <i class="fas fa-mobile"></i><span>Responsive Dev</span>
+          </div>
+          <div class="service-mini-card cyan-glow">
+            <i class="fas fa-expand"></i><span>Resolution Opt</span>
+          </div>
+          <div class="service-mini-card blue-glow">
+            <i class="fas fa-check-double"></i><span>Final Quality</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="simple-footer center">
+    <a href="index.html" class="floating-home">
+      <i class="fas fa-home"></i>
+    </a>
+
+    <a href="index.html" class="floating-home">
+      <i class="fas fa-home"></i>
+    </a>
+
+    <footer
+      class="simple-footer center"
+      style="padding: 40px 0; border-top: 1px solid #222"
+    >
       <p>&copy; 2026 Portofolio. Built with HTML, CSS, & JS.</p>
     </footer>
   </body>
